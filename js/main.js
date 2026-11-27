@@ -56,6 +56,8 @@
   } catch {}
   // Próxima personalización: define aquí el enlace de Telegram oficial cuando esté listo.
 })();
+(() => {
+  const $ = (id) => document.getElementById(id);
   const promo = $("promo-modal");
   const openPromo = $("open-promo");
   const closePromo = () => {
@@ -77,3 +79,4 @@
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && promo.classList.contains("is-open")) closePromo();
   });
+})();
