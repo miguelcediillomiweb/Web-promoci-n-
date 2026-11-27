@@ -3,8 +3,8 @@
   const now = new Date();
   const hour = now.getHours();
   const greeting = hour < 12 ? "BUENOS DÍAS" : hour < 19 ? "BUENAS TARDES" : "BUENAS NOCHES";
-  const emoji = hour < 12 ? "☀️" : hour < 19 ? "🌇" : "🌙";
-  $("greeting").innerHTML = greeting + ' <span class="wave">' + emoji + '</span>';
+  const emoji = hour < 12 ? "🌅" : hour < 19 ? "🌤️" : "🌙";
+  $("greeting").innerHTML = greeting + ' <span class="day-emoji" role="img" aria-label="Saludo según el momento del día">' + emoji + '</span>';
   $("visit-date").textContent = new Intl.DateTimeFormat("es-MX", {weekday:"long", day:"numeric", month:"long", year:"numeric"}).format(now);
   $("visit-time").textContent = new Intl.DateTimeFormat("es-MX", {hour:"2-digit", minute:"2-digit", second:"2-digit"}).format(now);
   $("year").textContent = now.getFullYear();
