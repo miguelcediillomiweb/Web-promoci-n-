@@ -56,3 +56,24 @@
   } catch {}
   // Próxima personalización: define aquí el enlace de Telegram oficial cuando esté listo.
 })();
+  const promo = $("promo-modal");
+  const openPromo = $("open-promo");
+  const closePromo = () => {
+    promo.classList.remove("is-open");
+    promo.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  };
+  openPromo.addEventListener("click", () => {
+    promo.classList.add("is-open");
+    promo.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    $("modal-ok").focus();
+  });
+  promo.querySelectorAll("[data-close-promo]").forEach((el) => el.addEventListener("click", closePromo));
+  $("modal-ok").addEventListener("click", () => {
+    closePromo();
+    document.querySelector("#licencia").scrollIntoView({behavior:"smooth"});
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && promo.classList.contains("is-open")) closePromo();
+  });
