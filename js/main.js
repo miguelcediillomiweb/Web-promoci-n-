@@ -11,7 +11,6 @@
 
   const frame = $("drive-player");
   const stage = $("player-stage");
-  const shell = $("player-shell");
   const config = $("video-config");
   const input = $("drive-url");
   const fullBtn = $("fullscreen-btn");
@@ -47,7 +46,7 @@
   input.addEventListener("keydown", (event) => { if (event.key === "Enter") loadDrive(input.value); });
   fullBtn.addEventListener("click", async () => {
     try {
-      if (shell.requestFullscreen) await shell.requestFullscreen();
+      if (stage.requestFullscreen) await stage.requestFullscreen();
       else if (frame.requestFullscreen) await frame.requestFullscreen();
     } catch { status.textContent = "PANTALLA COMPLETA NO DISPONIBLE"; }
   });
