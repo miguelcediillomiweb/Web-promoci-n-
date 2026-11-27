@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="C.E.D.I.L.L.O BOT — tu punto de encuentro con el entretenimiento.">
+  <title>C.E.D.I.L.L.O BOT — Cine, series y música</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="topline"><span class="live-dot"></span> EXPERIENCIA DE ENTRETENIMIENTO <span class="topline-right">C.E.D.I.L.L.O BOT <span class="gold">●</span></span></div>
+
+  <header class="hero">
+    <nav class="nav">
+      <a class="brand" href="#" aria-label="C.E.D.I.L.L.O BOT inicio"><span class="brand-mark">C</span><span>C.E.D.I.L.L.O<span class="brand-sub">BOT · ENTERTAINMENT</span></span></a>
+      <a class="nav-cta" href="#licencia">OBTENER ACCESO <span>↗</span></a>
+    </nav>
+
+    <div class="welcome">
+      <span class="eyebrow"><span class="spark"></span> TU CARTELERA PERSONAL</span>
+      <h1 id="greeting">BUENAS TARDES <span class="wave">🌇</span></h1>
+      <p class="visit-line">Estás aquí el <span id="visit-date">—</span> · <span id="visit-time">—</span></p>
+    </div>
+
+    <div class="hero-copy">
+      <p class="overline">LAS HISTORIAS NO SE DETIENEN</p>
+      <h2>QUE COMIENCE<br><span>LA FUNCIÓN.</span></h2>
+      <p class="hero-description">Tu próximo momento favorito empieza con un clic.</p>
+      <a class="scroll-cue" href="#player"><span class="scroll-line"></span> BAJA Y DESCUBRE</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="poster-frame"><div class="poster-light"></div><div class="poster-title">CINEMA<br><i>AFTER DARK</i></div><div class="poster-credit">UNA EXPERIENCIA C.E.D.I.L.L.O</div></div>
+      <div class="reel reel-a"></div><div class="reel reel-b"></div>
+    </div>
+    <div class="hero-bottom"><span>01 / 03</span><span>PELÍCULAS · SERIES · MÚSICA</span><span>SCROLL PARA EXPLORAR ↓</span></div>
+  </header>
+
+  <main>
+    <section class="player-section section-pad" id="player">
+      <div class="section-heading">
+        <div><p class="overline">PANTALLA PRINCIPAL · 01</p><h2>EL ESPACIO<br><span>DE ESTRENO.</span></h2></div>
+        <p class="section-note">Prepara las palomitas.<br>La pantalla te espera.</p>
+      </div>
+      <div class="player-shell" id="player-shell">
+        <div class="player-top"><span><i class="live-dot"></i> REPRODUCTOR PRINCIPAL</span><span id="player-status">EN ESPERA</span></div>
+        <div class="player-stage" id="player-stage">
+          <div class="screen-beam"></div>
+          <div class="empty-screen" id="empty-screen">
+            <div class="play-ring">▶</div>
+            <p class="screen-kicker">TU PRÓXIMA FUNCIÓN</p>
+            <h3>EL ESPECTÁCULO<br><span>COMIENZA AQUÍ.</span></h3>
+            <p class="screen-hint">El video aparecerá aquí cuando agregues tu enlace de Google Drive.</p>
+          </div>
+          <iframe id="drive-player" title="Reproductor de video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="player-controls">
+          <span class="player-caption">C.E.D.I.L.L.O BOT <span class="gold">/</span> PRIVATE SCREENING</span>
+          <div class="control-actions">
+            <button class="outline-btn" id="configure-video" type="button">＋ AGREGAR VIDEO</button>
+            <button class="solid-btn" id="fullscreen-btn" type="button" disabled>⛶ PANTALLA COMPLETA</button>
+          </div>
+        </div>
+        <div class="video-config" id="video-config" hidden>
+          <label for="drive-url">ENLACE DE GOOGLE DRIVE</label>
+          <div class="config-row"><input id="drive-url" type="url" placeholder="https://drive.google.com/file/d/..." autocomplete="off"><button id="load-video" type="button">CARGAR VIDEO ↗</button></div>
+          <p>Usa un enlace de un video que tengas derecho a compartir. En Drive, configura el acceso como “Cualquier persona con el enlace: lector”.</p>
+        </div>
+      </div>
+      <p class="micro-note">La reproducción depende de los permisos del archivo, la conexión y la compatibilidad del navegador.</p>
+    </section>
+
+    <section class="platform-section section-pad">
+      <div class="section-heading">
+        <div><p class="overline">¿Y TODAVÍA PAGAS TODO ESO? · 02</p><h2>¿CUÁNTO SE TE VA<br><span>EN STREAMING?</span></h2></div>
+        <p class="section-note">Un vistazo a las plataformas<br>que ya conoces.</p>
+      </div>
+      <p class="section-intro">Ya viste cuánto sigues pagando por tener tantas plataformas. Mira cuántos nombres se acumulan en tus suscripciones:</p>
+      <div class="brand-grid" id="video-brands">
+        <span class="brand-tile red">NETFLIX</span><span class="brand-tile">Disney<span class="plus">+</span></span><span class="brand-tile violet">max</span><span class="brand-tile">prime video</span><span class="brand-tile orange">ViX</span><span class="brand-tile">Apple TV<span class="plus">+</span></span><span class="brand-tile blue">PARAMOUNT<span class="plus">+</span></span><span class="brand-tile">MUBI</span><span class="brand-tile orange">TUBI</span><span class="brand-tile">PLUTO TV</span><span class="brand-tile">CRUNCHYROLL</span><span class="brand-tile blue">CLARO VIDEO</span><span class="brand-tile">ROKU CHANNEL</span><span class="brand-tile">YouTube Movies</span>
+      </div>
+    </section>
+
+    <section class="music-section section-pad">
+      <div class="music-glow"></div>
+      <div class="section-heading">
+        <div><p class="overline">Y LA MÚSICA TAMBIÉN CUENTA · 03</p><h2>¿SIGUES PAGANDO<br><span>POR CADA CANCIÓN?</span></h2></div>
+        <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p class="section-intro">¿Y sigues pagando Spotify, YouTube Premium, Deezer, Tidal…? Hay un mundo de servicios musicales.</p>
+      <div class="music-grid">
+        <span>♫ SPOTIFY</span><span>YOUTUBE MUSIC</span><span>APPLE MUSIC</span><span>DEEZER</span><span>TIDAL</span><span>AMAZON MUSIC</span><span>SOUNDCLOUD</span><span>QOBUZ</span><span>NAPSTER</span><span>iHEARTRADIO</span><span>ANGHAMI</span><span>LAST.FM</span>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <div class="manifesto-mark">“</div>
+      <p class="overline">UNA INVITACIÓN, SIN RODEOS</p>
+      <h2>YO NO SÉ QUÉ<br>SIGUES <span>REGALANDO</span><br>TU DINERO…</h2>
+      <p class="coffee-line">Y A MÍ NI UN CAFÉ ME QUIERES DONAR. ☕</p>
+      <div class="manifesto-rule"></div>
+      <p class="manifesto-copy">Conoce el canal, revisa el catálogo y solicita información sobre las opciones de acceso y el contenido disponible con autorización.</p>
+    </section>
+
+    <section class="license-section section-pad" id="licencia">
+      <div class="license-card">
+        <div class="license-stamp">C<br><small>B</small></div>
+        <p class="overline">TU SIGUIENTE PASO</p>
+        <h2>PIDE TU<br><span>LICENCIA.</span></h2>
+        <p>Pide tu licencia y pide tu contenido en <strong>c.e.d.i.l.l.o bot</strong>.</p>
+        <p class="license-small">Deja de acumular suscripciones sin revisar qué utilizas. Consulta las opciones disponibles y elige contenido que puedas disfrutar legalmente.</p>
+        <a class="telegram-btn" id="telegram-link" href="#licencia" aria-label="Enlace de Telegram pendiente de configurar">CONTÁCTAME EN TELEGRAM <span>↗</span></a>
+        <p class="telegram-hint">El acceso a Telegram se habilitará cuando se agregue el enlace oficial del canal.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span><span>C.E.D.I.L.L.O<span class="brand-sub">BOT · ENTERTAINMENT</span></span></a><span>HECHO PARA DISFRUTAR EL CINE. <span class="gold">©</span> <span id="year"></span></span><a href="#player">VOLVER ARRIBA ↑</a></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
