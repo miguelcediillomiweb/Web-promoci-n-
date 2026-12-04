@@ -50,10 +50,10 @@
       else if (frame.requestFullscreen) await frame.requestFullscreen();
     } catch { status.textContent = "PANTALLA COMPLETA NO DISPONIBLE"; }
   });
-  const defaultCommercialVideo = "https://drive.google.com/file/d/1i6BVRGHbgIzzlFTiWngnIdXFrW6xhRbT/view?usp=drivesdk";
-  input.value = defaultCommercialVideo;
-  loadDrive(defaultCommercialVideo);
-  try { localStorage.setItem("cedilloDriveVideo", defaultCommercialVideo); } catch {}
+  try {
+    const saved = localStorage.getItem("cedilloDriveVideo");
+    if (saved) { input.value = saved; loadDrive(saved); }
+  } catch {}
   // Próxima personalización: define aquí el enlace de Telegram oficial cuando esté listo.
 })();
 (() => {
